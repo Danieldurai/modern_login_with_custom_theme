@@ -1,0 +1,90 @@
+/* Theme Configuration */
+:root {
+  /* Gradient */
+  --primary-gradient-bg: #7c3aed;
+  --primary-dark-gradient-bg: #6d28d9;
+  --secondary-gradient-bg: #2563eb;
+  --accent-gradient-bg: #06b6d4;
+
+  /* Btn Spl */
+  --primary-btn-spl: #7c3aed;
+  --primary-dark-btn-spl: #6d28d9;
+  --secondary-btn-spl: #2563eb;
+  --accent-btn-spl: #06b6d4;
+
+  /* Light Mode Colors */
+  --primary: #7c3aed;
+  --primary-dark: #6d28d9;
+  --secondary: #2563eb;
+  --accent: #06b6d4;
+
+  --bg-primary: #f9fafb;
+  --bg-secondary: #ffffff;
+  --bg-glass: rgba(255, 255, 255, 0.6);
+  --bg-glass-strong: rgba(255, 255, 255, 0.5);
+  --bg-overlay: rgba(0, 0, 0, 0.1);
+
+  --text-primary: #1f2937;
+  --text-secondary: #374151;
+  --text-tertiary: #6b7280;
+
+  --border-primary: #d1d5db;
+  --border-glass: rgba(255, 255, 255, 0.5);
+
+  --brand-overlay: rgba(255, 255, 255, 0.1);
+  --brand-text: #ffffff;
+  --brand-text-secondary: rgba(255, 255, 255, 0.9);
+  --brand-text-tertiary: rgba(255, 255, 255, 0.8);
+
+  --glass-icon-bg: rgba(255, 255, 255, 0.2);
+  --glass-icon-border: rgba(255, 255, 255, 0.3);
+
+  --shadow-default: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-hover: 0 10px 15px -3px rgba(124, 58, 237, 0.3);
+}
+
+[data-theme="dark"] {
+  /* Gradient */
+  --primary-gradient-bg: #0f172a;
+  --primary-dark-gradient-bg: #0f172a;
+  --secondary-gradient-bg: #0f172a;
+  --accent-gradient-bg: #0f172a;
+
+  /* Btn Spl */
+  --primary-btn-spl: #7c3aed;
+  --primary-dark-btn-spl: #6d28d9;
+  --secondary-btn-spl: #2563eb;
+  --accent-btn-spl: #06b6d4;
+
+  /* Dark Mode Colors */
+  --primary: #e2e8f0;
+  --primary-dark: #6d28d9;
+  --secondary: #2563eb;
+  --accent: #06b6d4;
+
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-glass: rgba(30, 41, 59, 0.6);
+  --bg-glass-strong: rgba(30, 41, 59, 0.5);
+  --bg-overlay: rgba(0, 0, 0, 0.3);
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #e2e8f0;
+  --text-tertiary: #94a3b8;
+
+  --border-primary: #334155;
+  --border-glass: rgba(255, 255, 255, 0.1);
+
+  --brand-overlay: rgba(255, 255, 255, 0.05);
+  --brand-text: #ffffff;
+  --brand-text-secondary: rgba(255, 255, 255, 0.95);
+  --brand-text-tertiary: rgba(255, 255, 255, 0.85);
+
+  --glass-icon-bg: rgba(255, 255, 255, 0.1);
+  --glass-icon-border: rgba(255, 255, 255, 0.2);
+
+  --shadow-default: 0 20px 25px -5px rgba(0, 0, 0, 0.4),
+    0 10px 10px -5px rgba(0, 0, 0, 0.2);
+  --shadow-hover: 0 10px 15px -3px rgba(139, 92, 246, 0.4);
+}
